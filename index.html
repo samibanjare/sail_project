@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal AI Assistant</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+
+    <div class="logo">
+      🤖 Personal AI
+    </div>
+
+    <button class="new-chat-btn" onclick="newChat()">
+      + New Chat
+    </button>
+
+    <div class="search-box">
+      <input
+        type="text"
+        placeholder="Search chats..."
+        id="searchInput"
+        onkeyup="searchChats()"
+      >
+    </div>
+
+    <div class="history-title">
+      Recent Chats
+    </div>
+
+    <div id="historyList" class="history-list"></div>
+
+  </aside>
+
+  <!-- Main Area -->
+  <main class="main">
+
+    <div id="welcomeScreen" class="welcome">
+
+      <div class="robot">🤖</div>
+
+      <h1>How can I help you today?</h1>
+
+      <div class="suggestions">
+
+        <button onclick="quickPrompt('How many leaves do I have?')">
+          Leave Balance
+        </button>
+
+        <button onclick="quickPrompt('What is my attendance?')">
+          Attendance
+        </button>
+
+        <button onclick="quickPrompt('Tell me my profile')">
+          Profile
+        </button>
+
+      </div>
+
+    </div>
+
+    <div id="chatBox" class="chat-box"></div>
+
+    <div id="typing" class="typing">
+      AI is typing...
+    </div>
+
+    <div class="input-container">
+
+      <input
+        type="text"
+        id="messageInput"
+        placeholder="Message Personal AI..."
+      >
+
+      <button onclick="sendMessage()">
+        ➤
+      </button>
+
+    </div>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
